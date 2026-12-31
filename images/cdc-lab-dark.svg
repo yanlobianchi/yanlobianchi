@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="300" viewBox="0 0 320 300" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', Helvetica, Arial, sans-serif">
+<rect width="320" height="300" rx="10" fill="#13231f"/>
+<text x="24" y="46" font-size="25" font-weight="700" fill="#e8eeec" text-anchor="start">cdc-consistency-lab</text>
+<text x="24" y="74" font-size="18" font-weight="400" fill="#a3b5b0" text-anchor="start">Bad event order, right data</text>
+<text x="24" y="133.5" font-size="18" font-weight="600" fill="#e8eeec" text-anchor="start">Late</text>
+<rect x="84" y="112" width="30" height="30" rx="4" fill="#f0ab55"/><text x="99" y="133.5" font-size="18" font-weight="700" fill="#0e1519" text-anchor="middle">2</text>
+<rect x="119" y="112" width="30" height="30" rx="4" fill="#f0ab55"/><text x="134" y="133.5" font-size="18" font-weight="700" fill="#0e1519" text-anchor="middle">1</text>
+<path d="M196 127H216" stroke="#a3b5b0" stroke-width="3"/><path d="M214 120L226 127L214 134Z" fill="#a3b5b0"/>
+<rect x="236" y="112" width="30" height="30" rx="4" fill="#4fc3ad"/><text x="251" y="133.5" font-size="18" font-weight="700" fill="#0e1519" text-anchor="middle">1</text>
+<rect x="271" y="112" width="30" height="30" rx="4" fill="#4fc3ad"/><text x="286" y="133.5" font-size="18" font-weight="700" fill="#0e1519" text-anchor="middle">2</text>
+<text x="24" y="183.5" font-size="18" font-weight="600" fill="#e8eeec" text-anchor="start">Twice</text>
+<rect x="84" y="162" width="30" height="30" rx="4" fill="#f0ab55"/><text x="99" y="183.5" font-size="18" font-weight="700" fill="#0e1519" text-anchor="middle">1</text>
+<rect x="119" y="162" width="30" height="30" rx="4" fill="#f0ab55"/><text x="134" y="183.5" font-size="18" font-weight="700" fill="#0e1519" text-anchor="middle">1</text>
+<rect x="154" y="162" width="30" height="30" rx="4" fill="#f0ab55"/><text x="169" y="183.5" font-size="18" font-weight="700" fill="#0e1519" text-anchor="middle">2</text>
+<path d="M196 177H216" stroke="#a3b5b0" stroke-width="3"/><path d="M214 170L226 177L214 184Z" fill="#a3b5b0"/>
+<rect x="236" y="162" width="30" height="30" rx="4" fill="#4fc3ad"/><text x="251" y="183.5" font-size="18" font-weight="700" fill="#0e1519" text-anchor="middle">1</text>
+<rect x="271" y="162" width="30" height="30" rx="4" fill="#4fc3ad"/><text x="286" y="183.5" font-size="18" font-weight="700" fill="#0e1519" text-anchor="middle">2</text>
+<text x="24" y="233.5" font-size="18" font-weight="600" fill="#e8eeec" text-anchor="start">Lost</text>
+<rect x="84" y="212" width="30" height="30" rx="4" fill="#f0ab55"/><text x="99" y="233.5" font-size="18" font-weight="700" fill="#0e1519" text-anchor="middle">1</text>
+<rect x="120" y="213" width="28" height="28" rx="4" fill="none" stroke="#5d7771" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M196 227H216" stroke="#a3b5b0" stroke-width="3"/><path d="M214 220L226 227L214 234Z" fill="#a3b5b0"/>
+<rect x="236" y="212" width="30" height="30" rx="4" fill="#4fc3ad"/><text x="251" y="233.5" font-size="18" font-weight="700" fill="#0e1519" text-anchor="middle">1</text>
+<rect x="271" y="212" width="30" height="30" rx="4" fill="#4fc3ad"/><text x="286" y="233.5" font-size="18" font-weight="700" fill="#0e1519" text-anchor="middle">2</text>
+<text x="84" y="278" font-size="18" font-weight="400" fill="#a3b5b0" text-anchor="start">events</text>
+<text x="236" y="278" font-size="18" font-weight="400" fill="#a3b5b0" text-anchor="start">target</text>
+</svg>

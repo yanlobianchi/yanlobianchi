@@ -1,65 +1,35 @@
 # Yan Lo Bianco
 
-### Senior Software Engineer · Back-end, Distributed Systems & AI-First Engineering
+**Senior back-end engineer: Java, distributed systems, and engineering with AI agents.**
 
-I build back-end systems that keep data consistent while everything around them changes: legacy migrations, event pipelines and, lately, AI agents that write and test code under human supervision. 8+ years in, I still write code every day.
+Goiânia, Brazil (UTC−3). Open to remote roles. [LinkedIn](https://www.linkedin.com/in/yanlobianchi/) | [Portfolio](https://yan-lobianco.netlify.app/en/)
 
-In more than seven years as an engineer at **ZG Soluções**, a health-tech company, about four and a half of them as a senior, I was the **sole developer of an analytics platform**, helped migrate the **most critical module of a legacy monolith to a multi-tenant, event-driven platform** with Kafka and CDC, and built an **AI development toolkit adopted as the default by all ~50 developers** in the company, which became the foundation for autonomous QA agents.
+## Open code
 
-**Goiânia, Brazil (UTC−3) · Open to senior back-end and full-stack roles, remote**
+<a href="https://github.com/yanlobianchi/agentic-dev-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="images/pipeline-dark.svg"><img src="images/pipeline-light.svg" width="500" alt="agentic-dev-pipeline, built with the process it ships. A loop: issue, spec, pull request, lessons, better pipeline, and back to the next issue. A person approves the spec, the pull request and each change to the pipeline."></picture></a>
+<a href="https://github.com/yanlobianchi/cdc-consistency-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="images/cdc-lab-dark.svg"><img src="images/cdc-lab-light.svg" width="320" alt="cdc-consistency-lab. Events 1 and 2 arrive late, twice or not at all, and the target still ends with 1 and 2 in every case."></picture></a>
 
-[LinkedIn](https://www.linkedin.com/in/yanlobianchi/) · [Portfolio](https://yan-lobianco.netlify.app)
+**[agentic-dev-pipeline](https://github.com/yanlobianchi/agentic-dev-pipeline)** takes a ticket from spec to release with coding agents: one skill per stage, tested scripts for the gates, and a person on the decisions.
 
----
+It is developed with its own process, in public. Follow one ticket: [issue #39](https://github.com/yanlobianchi/agentic-dev-pipeline/issues/39), its [spec](https://github.com/yanlobianchi/agentic-dev-pipeline/blob/main/docs/specs/39.md), [pull request](https://github.com/yanlobianchi/agentic-dev-pipeline/pull/42) and [lessons](https://github.com/yanlobianchi/agentic-dev-pipeline/blob/main/docs/lessons/39.md), and the [pipeline fix](https://github.com/yanlobianchi/agentic-dev-pipeline/pull/46) that came from them. On 30 December 2026 the repo had 23 merged pull requests, 15 specs and lessons from 8 tickets.
 
-## What I work on
+<!-- Demo: when agentic-dev-pipeline#49 is done, put the GIF here:
+<img src="images/demo.gif" width="830" alt="A ticket going through the pipeline, from issue to merged pull request">
+-->
 
-**Data consistency in distributed systems.** CDC with Debezium, idempotent upserts, out-of-order events, entities that wait for data that doesn't exist yet, and automated reconciliation when events get lost.
+**[cdc-consistency-lab](https://github.com/yanlobianchi/cdc-consistency-lab)** keeps a multi-tenant database correct when change events arrive late, twice or never. It runs on Java 21, Kafka Streams, Debezium and PostgreSQL, with a one-command demo and tests against a real database, including 50 concurrent races.
 
-**AI-first engineering, with guardrails.** Spec-driven development with agents, TDD loops with clear exit criteria, defense in depth (deterministic hooks, least-privilege service accounts, read-only production access) and a human on every merge and deploy.
+## Seven years at ZG Soluções
 
-**Reliability you can measure.** Load tests before optimizing, alerts and dashboards as code, and incident monitoring that summarizes production by severity.
+I was an engineer at this Brazilian health-tech company from August 2019 to November 2026, and a senior from July 2022. The code belongs to the company, so I can describe this work but not link to it.
 
----
+- **Monolith to event-driven platform.** I helped migrate the most critical module to a multi-tenant platform with Kafka and Debezium, while the old system kept running.
+- **AI development toolkit.** I built the internal toolkit that about 50 developers adopted, and a QA agent that tests tickets in isolated Kubernetes jobs.
+- **Production support.** I moved an approval step out of the HTTP request and into Kafka, which cut the endpoint's p95 from 26 s to 3 s. I also put 88 SigNoz alerts under version control.
+- **Hospital analytics.** I was the lead developer of a platform used by more than 100 hospitals, fed by many PostgreSQL databases into Elasticsearch.
 
-## Selected work
+## Tools and education
 
-The code is employer-owned, so these are described, not linked. Happy to walk through any of them in a call.
+I work mostly with Java, Groovy, Spring Boot, Micronaut, Kafka, PostgreSQL, Redis, Kubernetes, Angular and Claude Code. I am studying Kotlin.
 
-| Project | What it demonstrates | Stack |
-| --- | --- | --- |
-| **AI development toolkit** | Spec → plan → TDD → review → QA → showcase → deploy, one skill per stage. Rolled out to ~50 developers through a hook; foundation for an autonomous QA agent that runs tests in isolated Kubernetes jobs and made manual QA the exception. 30+ shared skills. | Claude Code, MCP, Kubernetes, Jira |
-| **Monolith → event-driven platform** | Incremental migration (Strangler Fig) of the product's most critical module. Debezium reads each legacy database's WAL; Kafka Streams acts as an anti-corruption layer; composite keys and upserts make replays safe; two-layer reconciliation triggers Debezium incremental snapshots. Real-time UI updates with Redis Pub/Sub and WebSocket. | Micronaut, Groovy, Kafka, Debezium, PostgreSQL, Kubernetes |
-| **AI-first observability** | k6 load tests to find bottlenecks, SigNoz alerts and dashboards as code, a skill that turns every production incident into a new alert, and a monitor that reports all production environments every 30 minutes. | SigNoz, OpenTelemetry, Prometheus, k6 |
-| **Analytics platform** | Continuous ETL from many PostgreSQL databases into Elasticsearch, APM-driven query tuning, a data catalog, an approval workflow for reports, and a batch export engine. Proposed the move to a columnar OLAP database (ClickHouse). | Spring Batch, Elasticsearch, Elastic APM, Angular |
-
----
-
-## How I work
-
-- **Start from the problem.** Who it hurts, what it costs, and how we'll know it's solved.
-- **Evolve, don't rewrite.** Old and new systems run side by side until the switch is safe.
-- **Measure before optimizing.** Traces, profiling and load tests decide where effort goes.
-- **Make failure cheap.** Idempotency turns retries and false positives into non-events.
-- **AI amplifies discipline, it doesn't replace it.** Good specs, good tests, a human in the loop.
-
----
-
-## Stack
-
-**Languages:** Java, Groovy, Kotlin, TypeScript, SQL, Python  
-**Back-end:** Micronaut, Spring Boot, Grails, Hibernate/JPA, REST, reactive programming  
-**Data & messaging:** Kafka, Kafka Streams, Debezium, PostgreSQL, Elasticsearch, Redis  
-**Infrastructure:** Kubernetes, Docker, Helm, ArgoCD, Jenkins, Ansible  
-**Observability:** SigNoz, OpenTelemetry, Prometheus, Grafana, Elastic APM, k6  
-**AI:** Claude Code (agents, skills, hooks, harness and loop engineering), MCP servers
-
-## Interests
-
-Software architecture, distributed systems, data engineering, serverless, and the responsible use of AI agents in production. Also calculus and theory of computation.
-
-## Education
-
-B.Eng. Computer Engineering, Pontifícia Universidade Católica de Goiás · Undergraduate research (PIBIC/CNPq) on palm-vein biometrics with PCA and KNN
-
-From university: a [compiler](https://github.com/yanlobianchi/Compiler), a [Bison calculator interpreter](https://github.com/yanlobianchi/interpreter-bison-calc), and distributed-systems coursework with [sockets](https://github.com/yanlobianchi/sistemas-distribuidos.vacina-socket) and [REST](https://github.com/yanlobianchi/sistemasdistribuidos.restapi).
+I have a degree in Computer Engineering from PUC Goiás. Four projects from that time: a [compiler](https://github.com/yanlobianchi/Compiler), a [calculator interpreter in Bison](https://github.com/yanlobianchi/interpreter-bison-calc), and distributed systems with [sockets](https://github.com/yanlobianchi/sistemas-distribuidos.vacina-socket) and [REST](https://github.com/yanlobianchi/sistemasdistribuidos.restapi).

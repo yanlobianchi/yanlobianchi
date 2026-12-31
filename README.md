@@ -21,9 +21,9 @@ It is developed with its own process, in public. Follow one ticket: [issue #39](
 
 **[cdc-consistency-lab](https://github.com/yanlobianchi/cdc-consistency-lab)** keeps a multi-tenant database correct when change events arrive late, twice or never. It runs on Java 21, Kafka Streams, Debezium and PostgreSQL, with a one-command demo and tests against a real database, including 50 concurrent races.
 
-## Seven years at ZG Soluções
+## Eight years at ZG Soluções
 
-I was an engineer at this Brazilian health-tech company from August 2019 to November 2026, and a senior from July 2022. The code belongs to the company, so I can describe this work but not link to it.
+I was a developer at this Brazilian health-tech company from August 2018 to November 2026, starting as a software development intern and working as a senior engineer from July 2022. The code belongs to the company, so I can describe this work but not link to it.
 
 - **Monolith to event-driven platform.** I helped migrate the most critical module to a multi-tenant platform with Kafka and Debezium, while the old system kept running.
 - **AI development toolkit.** I built the internal toolkit that about 50 developers adopted, and a QA agent that tests tickets in isolated Kubernetes jobs.

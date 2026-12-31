@@ -21,9 +21,9 @@ A esteira é desenvolvida com o próprio processo, em público. Acompanhe um tic
 
 **[cdc-consistency-lab](https://github.com/yanlobianchi/cdc-consistency-lab)** mantém correto um banco multi-tenant quando os eventos de mudança chegam atrasados, repetidos ou nem chegam. Usa Java 21, Kafka Streams, Debezium e PostgreSQL, com uma demo que roda com um só comando e testes contra um banco real, incluindo 50 disputas concorrentes.
 
-## Sete anos na ZG Soluções
+## Oito anos na ZG Soluções
 
-Fui engenheiro nesta healthtech brasileira de agosto de 2019 a novembro de 2026, e sênior a partir de julho de 2022. O código é da empresa, então posso descrever esse trabalho, mas não colocar links para ele.
+Fui desenvolvedor nesta healthtech brasileira de agosto de 2018 a novembro de 2026: comecei como estagiário de desenvolvimento e fui engenheiro sênior a partir de julho de 2022. O código é da empresa, então posso descrever esse trabalho, mas não colocar links para ele.
 
 - **Do monolito à plataforma orientada a eventos.** Participei da migração do módulo mais crítico para uma plataforma multi-tenant com Kafka e Debezium, com o sistema antigo ainda em operação.
 - **Toolkit de desenvolvimento com IA.** Criei o toolkit interno que cerca de 50 desenvolvedores adotaram e um agente de QA que testa tickets em jobs isolados no Kubernetes.

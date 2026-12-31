@@ -4,7 +4,7 @@
 
 I build back-end systems that keep data consistent while everything around them changes: legacy migrations, event pipelines and, lately, AI agents that write and test code under human supervision. 8+ years in, I still write code every day.
 
-Over seven years as a senior engineer at **ZG Soluções**, a health-tech company, I was the **sole developer of an analytics platform**, helped migrate the **most critical module of a legacy monolith to a multi-tenant, event-driven platform** with Kafka and CDC, and built an **AI development toolkit adopted as the default by all ~50 developers** in the company, which became the foundation for autonomous QA agents.
+In more than seven years as an engineer at **ZG Soluções**, a health-tech company, about four and a half of them as a senior, I was the **sole developer of an analytics platform**, helped migrate the **most critical module of a legacy monolith to a multi-tenant, event-driven platform** with Kafka and CDC, and built an **AI development toolkit adopted as the default by all ~50 developers** in the company, which became the foundation for autonomous QA agents.
 
 **Goiânia, Brazil (UTC−3) · Open to senior back-end and full-stack roles, remote**
 

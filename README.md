@@ -1,5 +1,7 @@
 # Yan Lo Bianco
 
+English | [Português](https://github.com/yanlobianchi/yanlobianchi/blob/main/README.pt-BR.md)
+
 **Senior back-end engineer: Java, distributed systems, and engineering with AI agents.**
 
 Goiânia, Brazil (UTC−3). Open to remote roles. [LinkedIn](https://www.linkedin.com/in/yanlobianchi/) | [Portfolio](https://yan-lobianco.netlify.app/en/)

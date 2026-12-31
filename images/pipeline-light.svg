@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="300" viewBox="0 0 500 300" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', Helvetica, Arial, sans-serif">
 <rect width="500" height="300" rx="10" fill="#e6f1ee"/>
 <text x="28" y="46" font-size="27" font-weight="700" fill="#142028" text-anchor="start">agentic-dev-pipeline</text>
-<text x="28" y="74" font-size="18" font-weight="400" fill="#4a5b64" text-anchor="start">Built with the process it ships</text>
-<rect x="70" y="128" width="360" height="100" rx="50" fill="none" stroke="#0d7a68" stroke-width="6"/>
+<text x="28" y="74" font-size="20" font-weight="400" fill="#4a5b64" text-anchor="start">Built with the process it ships</text>
+<rect x="40" y="128" width="420" height="100" rx="50" fill="none" stroke="#0d7a68" stroke-width="6"/>
 <path d="M183 118L198 128L183 138Z" fill="#0d7a68"/>
 <path d="M303 118L318 128L303 138Z" fill="#0d7a68"/>
 <path d="M257 218L242 228L257 238Z" fill="#0d7a68"/>
-<circle cx="130" cy="128" r="13" fill="#0d7a68" stroke="#e6f1ee" stroke-width="4"/>
-<text x="130" y="164" font-size="18" font-weight="600" fill="#142028" text-anchor="middle">Issue</text>
+<circle cx="115" cy="128" r="13" fill="#0d7a68" stroke="#e6f1ee" stroke-width="4"/>
+<text x="115" y="167" font-size="21" font-weight="600" fill="#142028" text-anchor="middle">Issue</text>
 <circle cx="250" cy="128" r="13" fill="#b4650c" stroke="#e6f1ee" stroke-width="4"/>
-<text x="250" y="164" font-size="18" font-weight="600" fill="#142028" text-anchor="middle">Spec</text>
+<text x="250" y="167" font-size="21" font-weight="600" fill="#142028" text-anchor="middle">Spec</text>
 <circle cx="370" cy="128" r="13" fill="#b4650c" stroke="#e6f1ee" stroke-width="4"/>
-<text x="370" y="164" font-size="18" font-weight="600" fill="#142028" text-anchor="middle">Pull request</text>
+<text x="370" y="167" font-size="21" font-weight="600" fill="#142028" text-anchor="middle">Pull request</text>
 <circle cx="330" cy="228" r="13" fill="#0d7a68" stroke="#e6f1ee" stroke-width="4"/>
-<text x="330" y="208" font-size="18" font-weight="600" fill="#142028" text-anchor="middle">Lessons</text>
+<text x="330" y="207" font-size="21" font-weight="600" fill="#142028" text-anchor="middle">Lessons</text>
 <circle cx="165" cy="228" r="13" fill="#b4650c" stroke="#e6f1ee" stroke-width="4"/>
-<text x="165" y="208" font-size="18" font-weight="600" fill="#142028" text-anchor="middle">Better pipeline</text>
-<circle cx="37" cy="272" r="9" fill="#b4650c"/><text x="54" y="278" font-size="18" font-weight="400" fill="#4a5b64" text-anchor="start">a person approves</text>
+<text x="165" y="207" font-size="21" font-weight="600" fill="#142028" text-anchor="middle">Better pipeline</text>
+<circle cx="37" cy="272" r="9" fill="#b4650c"/><text x="54" y="278" font-size="20" font-weight="400" fill="#4a5b64" text-anchor="start">a person approves</text>
 </svg>
